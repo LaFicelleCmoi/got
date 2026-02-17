@@ -1,0 +1,121 @@
+:root {
+    --night: #0B0C10;
+    --gold: #C5A059;
+    --steel: #46484B;
+    --blood: #8a0303;
+    --parchment: #fcf5e5;
+}
+
+body {
+    background-color: var(--night);
+    color: var(--parchment);
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: radial-gradient(circle, rgba(197, 160, 89, 0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+.formation-content {
+    max-width: 800px;
+    background: rgba(11, 12, 16, 0.95);
+    padding: 3rem;
+    border: 2px solid var(--gold);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8), inset 0 0 50px rgba(197, 160, 89, 0.1);
+    position: relative;
+    margin: 20px;
+}
+
+.formation-content::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    pointer-events: none;
+}
+
+h1, h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin-top: 2rem;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+h2::before {
+    content: "⚔";
+    margin-right: 15px;
+    color: var(--blood);
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+}
+
+li::before {
+    content: "•";
+    color: var(--gold);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+strong {
+    color: var(--gold);
+    font-family: 'Cinzel', serif;
+}
+
+.formation-link {
+    display: inline-block;
+    margin-top: 3rem;
+    padding: 12px 30px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    transition: all 0.3s;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.formation-link:hover {
+    background: var(--gold);
+    color: var(--night);
+    box-shadow: 0 0 15px var(--gold);
+}
+
+.badge-sigil {
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 60px;
+    filter: sepia(1) saturate(2);
+}

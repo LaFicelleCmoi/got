@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Loïs Clerc - Main du Code</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+
+<body class="winter-is-coming">
+
+<header>
+    <nav class="kings-landing-nav">
+        <div class="logo-area">
+            <span class="logo-text">LOÏS CLERC</span>
+        </div>
+
+        <div class="nav-controls">
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-snowflake" id="themeIcon"></i>
+            </div>
+            <a href="#" id="openBtn" class="herald-icon">
+                <div class="burger-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </a>
+        </div>
+    </nav>
+</header>
+
+<!-- SIDENAV (Menu latéral) -->
+<div id="mySidenav" class="sidenav">
+    <a id="closeBtn" href="#" class="close">&times;</a>
+    <ul class="nav-links">
+        <li><a href="#hero">Le Trône</a></li>
+        <li><a href="#about">La Citadelle</a></li>
+        <li><a href="#skills">Savoirs</a></li>
+        <li><a href="#Experiences">Lignée</a></li>
+        <li><a href="#projects">Conquêtes</a></li>
+        <li><a href="#contact">Le Conseil</a></li>
+    </ul>
+</div>
+
+<section id="hero">
+    <div class="hero-content">
+        <span class="sigil-badge">Maison Epitech • 2026 – 2028</span>
+        <h1 class="title-gold">Loïs Clerc</h1>
+        <h2>Premier du Nom, Étudiant en Informatique & Gardien de la Cybersécurité</h2>
+        <div class="hero-buttons">
+            <a href="#contact" class="btn-valyrian">Prêter Serment</a>
+            <a href="assets/CV.pdf" target="_blank" class="btn-stark">Récupérer le Parchemin</a>
+        </div>
+    </div>
+</section>
+
+<main>
+
+    <section id="about" class="parchment-section">
+        <h3 class="section-title">À Propos du Chevalier</h3>
+        <div class="about-container">
+            <div class="profile-frame">
+                <img src="assets/Photo.png" alt="Loïs Clerc">
+            </div>
+            <div class="parchment-text">
+                <p>Étudiant en informatique passionné par le développement web, la cybersécurité et l'électronique. Je cherche à mettre en avant mes compétences techniques et mes projets.</p>
+                <p>Je suis actuellement en recherche d'alternance pour une durée de 33 mois pour parfaire ma formation au sein du royaume technologique.</p>
+                <p>En dehors de mes études, je suis un grand passionné de Formule 1, de jeux vidéo et de mangas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="dark-section">
+        <div class="section-container">
+            <h3 class="section-title">Grimoires & Savoirs</h3>
+
+            <div class="skills-grid">
+
+                <div class="skill-item">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <h4>Web Forge</h4>
+                    <p>HTML5 / CSS3 / JavaScript</p>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fab fa-python skill-icon"></i>
+                    <h4>Langue Serpentine</h4>
+                    <p>Python Scripting</p>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fas fa-shield-alt skill-icon"></i>
+                    <h4>Défense des Murs</h4>
+                    <p>Réseaux & Cybersécurité</p>
+                </div>
+
+                <div class="skill-item">
+                    <i class="fas fa-microchip skill-icon"></i>
+                    <h4>Mécanique d'Essos</h4>
+                    <p>Électronique embarquée</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION EXPÉRIENCES (NOUVELLE VERSION) ========== -->
+    <section id="Experiences" class="parchment-section">
+        <h3 class="section-title">Lignée des Expériences</h3>
+        <div class="timeline">
+            <div class="scroll-container">
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5>Mai/Juin 2024 <span>•</span> SNCF <span>•</span> Stage administrateur réseaux et systèmes</h5>
+                        <ul>
+                            <li>Installation et configuration de SWITCH à l'aide de MobaXterm</li>
+                            <li>Installation des programmes pour la vidéosurveillance et affichage des trains</li>
+                            <li>Configuration de poste de contrôle</li>
+                            <li>Configuration de Modem WiFi</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5>Mai 2023 <span>•</span> AIPS <span>•</span> Stage installateur d'alarmes</h5>
+                        <ul>
+                            <li>Installation et maintenance d'alarmes incendies et sonores</li>
+                            <li>Installation et maintenance de SWITCH</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5>Octobre 2022 <span>•</span> Direct Sécurité <span>•</span> Stage réparateur et installateur de vidéosurveillance</h5>
+                        <ul>
+                            <li>Réparation et installation de caméras de surveillance</li>
+                            <li>Vente de matériel de vidéosurveillance, vente en ligne, modification du site internet</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5>Mai 2022 <span>•</span> Point Express Mobile <span>•</span> Stage réparateur et vendeur en téléphonie</h5>
+                        <ul>
+                            <li>Réparation de smartphones, iPhones, tablettes…</li>
+                            <li>Vente de matériel de téléphonie</li>
+                            <li>Commandes de pièces, gestion des stocks</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5>Novembre 2021 <span>•</span> Maison Electro Services <span>•</span> Stage réparateur électroménager</h5>
+                        <ul>
+                            <li>Maintenance et réparation d'électroménager</li>
+                            <li>Installation et mise en service de télévisions et box internet</li>
+                            <li>Conseil et vente, gestion de la caisse</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5>Juin 2021 <span>•</span> Connectic <span>•</span> Stage vendeur et réparateur de matériel électronique</h5>
+                        <ul>
+                            <li>Maintenance et réparation de matériel électronique</li>
+                            <li>Soudure industrielle sur des circuits intégrés</li>
+                            <li>Mise en vente en ligne de produits</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h5>Janvier 2021 <span>•</span> Société Aubagnaise d'électricité <span>•</span> Aide électricien</h5>
+                        <ul>
+                            <li>Découverte du métier d'électricien</li>
+                            <li>Manipulation d'outils spécifiques</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="dark-section">
+        <div class="section-container">
+            <h3 class="section-title">Grandes Conquêtes</h3>
+
+            <div class="horizontal-scroll">
+
+                <article class="project-card">
+                    <h4>Projet Pendu</h4>
+                    <p>Développement en Python avec manipulation de chaînes de caractères.</p>
+                    <a href="https://github.com/LaFicelleCmoi/Pendu" target="_blank" class="project-link">Voir l'acte</a>
+                </article>
+
+                <article class="project-card">
+                    <h4>Arrosage Auto</h4>
+                    <p>Système IoT basé sur Raspberry Pi pour l'automatisation agricole.</p>
+                    <a href="https://github.com/LaFicelleCmoi/Arrosage" target="_blank" class="project-link">Voir l'acte</a>
+                </article>
+
+                <article class="project-card">
+                    <h4>Portfolio V1</h4>
+                    <p>Création d'un CV numérique interactif en HTML/CSS/JS.</p>
+                    <a href="https://github.com/LaFicelleCmoi/CV-Num-rique-Portfolio" target="_blank" class="project-link">Voir l'acte</a>
+                </article>
+
+                <article class="project-card">
+                    <h4>Jeu 2D</h4>
+                    <p>Développement Java avec la bibliothèque LibGDX.</p>
+                    <a href="https://github.com/LaFicelleCmoi/Jeu-2D" target="_blank" class="project-link">Voir l'acte</a>
+                </article>
+
+                <article class="project-card">
+                    <h4>Smart Fridge</h4>
+                    <p>Réfrigérateur intelligent avec capteurs IoT et interface web.</p>
+                    <a href="https://github.com/LaFicelleCmoi/Smart-Fridge" target="_blank" class="project-link">Voir l'acte</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="houses-contact">
+        <h3 class="section-title">Mander un Corbeau</h3>
+        <div class="sigil-map">
+            <div class="cross-divider"></div>
+
+            <a href="https://github.com/LaFicelleCmoi" target="_blank" class="house-item house-top">
+                <i class="fab fa-github sigil-icon"></i>
+                <div class="house-name">GitHub</div>
+                <div class="house-motto">Code is Coming</div>
+            </a>
+
+            <a href="mailto:lois.clerc@epitech.eu" class="house-item house-left">
+                <i class="fas fa-envelope sigil-icon"></i>
+                <div class="house-name">Email</div>
+                <div class="house-motto">Mander</div>
+            </a>
+
+            <a href="tel:0600000000" class="house-item house-right">
+                <i class="fas fa-phone sigil-icon"></i>
+                <div class="house-name">Porteur</div>
+                <div class="house-motto">Appeler</div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/lo%C3%AFs-clerc-a46583386/" target="_blank" class="house-item house-bottom">
+                <i class="fab fa-linkedin sigil-icon"></i>
+                <div class="house-name">LinkedIn</div>
+                <div class="house-motto">Lignée</div>
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Loïs Clerc © - 2025 • Le Nord n'oublie jamais</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
